@@ -2,6 +2,10 @@
 
 An AI-powered full-stack web application that parses resumes in PDF format, analyzes skills and qualifications against industry job roles, computes percentage match scores, identifies missing skills, and permanently persists candidate analysis results into a MySQL database.
 
+## Live Demo
+
+[AI Resume Analyzer](https://resume-analyzer-job-recommendation.onrender.com/)
+
 ---
 
 ## 🌟 Key Features
@@ -217,5 +221,3 @@ git push origin main
 1. **OCR Support**: Currently processes standard digital PDF text. Future updates can integrate Tesseract OCR for scanned PDF images.
 2. **AI Semantic Matching**: Future enhancements can integrate LLM embeddings (e.g. Gemini API / LangChain4j) for deep semantic comprehension beyond keyword matching.
 3. **Role-Based Authentication**: Adding Spring Security with JWT tokens for multi-tenant recruiter portals.
-
-  ## final link of my project:https://resume-analyzer-app-production-3ef4.up.railway.app
