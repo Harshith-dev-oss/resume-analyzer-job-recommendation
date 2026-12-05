@@ -30,11 +30,9 @@ public class RecommendationService {
 
     public Map<String, Object> analyzePdfResume(String name, MultipartFile file, List<Job> jobs) {
         String resumeText = "";
-        try {
-            PDDocument document = PDDocument.load(file.getInputStream());
+        try (PDDocument document = PDDocument.load(file.getInputStream())) {
             PDFTextStripper stripper = new PDFTextStripper();
             resumeText = stripper.getText(document).toLowerCase();
-            document.close();
         } catch (Exception e) {
             e.printStackTrace();
             Map<String, Object> error = new HashMap<>();

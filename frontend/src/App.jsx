@@ -252,7 +252,7 @@ export default function App() {
               {analysis.analysisId && (
                 <div className="badge-saved">
                   <span>
-                    ✓ <strong>Saved to MySQL Database</strong> (Analysis ID: #{analysis.analysisId})
+                    ✓ <strong>Saved to Database</strong> (Analysis ID: #{analysis.analysisId})
                   </span>
                   {analysis.savedAt && <span>{new Date(analysis.savedAt).toLocaleTimeString()}</span>}
                 </div>
@@ -310,7 +310,7 @@ export default function App() {
             ) : isLoadingHistory && records.length === 0 ? (
               <p className="empty-state">Loading saved records...</p>
             ) : records.length === 0 ? (
-              <p className="empty-state">No saved resume analyses found in MySQL yet.</p>
+              <p className="empty-state">No saved resume analyses found in the database yet.</p>
             ) : (
               records.map((record) => (
                 <HistoryItem key={record.id} record={record} onDelete={deleteHistoryRecord} />
